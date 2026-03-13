@@ -19,11 +19,11 @@ public class CirculoTest {
   
 
     @Test
-    public void testCalcularRadio() {
-        Circulo miCirculo=new Circulo(1);
-        double area=miCirculo.calcularArea();
+    public void mostrarRadio() {
+        Circulo miCirculo=new Circulo(4);
+        double perimetro=miCirculo.calcularPerimetro();
         
-        assertEquals(Math.PI,area,0);
+        assertEquals(12.56,perimetro,0.01);
     }
     
 }
