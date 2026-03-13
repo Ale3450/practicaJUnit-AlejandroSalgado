@@ -21,9 +21,9 @@ public class CirculoTest {
     @Test
     public void mostrarRadio() {
         Circulo miCirculo=new Circulo(4);
-        double perimetro=miCirculo.calcularPerimetro();
+       double resultado = Circulo.mostrarRadio(miCirculo);
         
-        assertEquals(12.56,perimetro,0.01);
+        assertEquals(4, resultado);
     }
     
 }
