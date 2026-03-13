@@ -20,8 +20,8 @@ public class CirculoTest {
 
     @Test
     public void testMostrarRadio() {
-        Circulo miCirculo=new Circulo();
-        assertEquals(0,miCirculo.getRadio());
+        Circulo miCirculo=new Circulo(5.0);
+        assertEquals(5.0,miCirculo.getRadio());
     }
     
 }
